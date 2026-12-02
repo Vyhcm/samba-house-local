@@ -1,0 +1,1 @@
+import{Jt as e,Qt as t}from"./app-BBJmLk6h.js";var n=e();function r(){return(0,n.jsx)(t,{to:`/admin`,replace:!0})}export{r as default};

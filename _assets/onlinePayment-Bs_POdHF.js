@@ -1,0 +1,1 @@
+import{F as e,N as t,S as n}from"./app-BBJmLk6h.js";var r=t({token:e().trim().min(8).max(64)}),i=e=>n(`payments/create`,`POST`,r.parse(e)),a=`Online (InfinitePay)`,o=e=>e===a;export{o as n,i as r,a as t};

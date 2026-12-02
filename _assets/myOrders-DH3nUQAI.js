@@ -1,0 +1,1 @@
+var e=`samba-orders-v1`,t=/^[a-f0-9]{32}$/;function n(){try{let n=localStorage.getItem(e),r=n?JSON.parse(n):[];return Array.isArray(r)?r.filter(e=>typeof e==`string`&&t.test(e)):[]}catch{return[]}}function r(r){if(t.test(r))try{let t=[r,...n().filter(e=>e!==r)].slice(0,20);localStorage.setItem(e,JSON.stringify(t))}catch{}}export{r as n,n as t};

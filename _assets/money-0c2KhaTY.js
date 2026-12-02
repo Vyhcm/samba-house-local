@@ -1,0 +1,1 @@
+function e(e){return(e/100).toLocaleString(`pt-BR`,{style:`currency`,currency:`BRL`})}export{e as t};

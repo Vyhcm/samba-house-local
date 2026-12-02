@@ -1,0 +1,1 @@
+function e(e,t){let n=e.replace(/\D/g,``);return`https://wa.me/${n.length<=11?`55${n}`:n}?text=${encodeURIComponent(t)}`}export{e as t};

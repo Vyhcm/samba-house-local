@@ -1,0 +1,1 @@
+import{a as e}from"./rolldown-runtime-sJBDdmOt.js";import{Jt as t,nn as n}from"./app-BBJmLk6h.js";import{t as r}from"./Input.module-CRO4DJj2.js";var i=e(n()),a=t(),o=(0,i.forwardRef)(({className:e,...t},n)=>(0,a.jsx)(`input`,{ref:n,className:`${r.input} ${e||``}`,...t}));o.displayName=`Input`;export{o as t};
